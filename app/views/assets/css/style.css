@@ -1,0 +1,161 @@
+body {
+    padding: 200px 100px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+  }
+
+  .container-card-tiket {
+    position: relative;
+    margin-bottom: 100px;
+  }
+
+  /* Stadion container */
+  .stadium {
+
+    position: relative;
+    width: 900px;
+    height: 500px;
+    background-color: #3cb371;
+    border: 5px solid #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    margin: 20px 0;
+  }
+
+  /* Garis tengah lapangan */
+  .center-line {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    height: 100%;
+    width: 2px;
+    background-color: #fff;
+  }
+
+  /* Lingkaran tengah */
+  .center-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120px;
+    height: 120px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* Kotak penalti */
+  .penalty-box {
+    position: absolute;
+    width: 100px;
+    height: 50%;
+    border: 2px solid #fff;
+  }
+
+  .penalty-box.left {
+    top: 25%;
+    left: 0;
+  }
+
+  .penalty-box.right {
+    top: 25%;
+    right: 0;
+  }
+
+  /* Tribun */
+  .tribune {
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border: 1px solid black;
+  }
+
+  .tribune.top {
+    top: -140px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+  }
+
+  .tribune.bottom {
+    bottom: -140px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+  }
+
+  .tribune.left {
+    left: -140px;
+    top: 50%;
+    transform: translateY(-50%);
+    flex-direction: column;
+    height: 80%;
+  }
+
+  .tribune.right {
+    right: -140px;
+    top: 50%;
+    transform: translateY(-50%);
+    flex-direction: column;
+    height: 80%;
+  }
+
+  /* Kursi sebagai tombol */
+  .seat {
+    width: 30px;
+    height: 30px;
+    background-color: #00ff22;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: all 0.2s;
+  }
+
+  #confirm-seats { 
+    width: 50%;
+    margin-top: 170px;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    font-size: 20px;
+  }
+
+  #confirm-seats:hover {
+    background-color: #00ff22;
+  }
+
+  /* Hover efek */
+  .seat:hover {
+    transform: scale(1.1);
+  }
+
+  /* Kursi yang dipilih */
+  .seat.selected {
+    background-color: #cc0000;
+    color: #fff;
+  }
+
+  /* Judul */
+  h1 {
+    color: #fff;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    position: absolute;
+    top: 100px;
+  }
